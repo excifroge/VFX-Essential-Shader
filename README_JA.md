@@ -6,6 +6,11 @@
 
 **ドキュメント** ([English](README.md), [日本語](README_JA.md), [中文](README_ZH.md))
 
+<p align="center">
+  <img width="100%" src="Documentation~/Images/showcase_ice.webp" alt="氷のスパイクエフェクト"><br>
+  <font color="grey">Shurikenで制作した氷のスパイクエフェクト。氷のメッシュ（スパイクと破片）以外はすべてVFX Essential Shaderを使用しています。</font>
+</p>
+
 *VFX Essential Shader*は、Unity Universal Render Pipeline (URP)向けの汎用エフェクトシェーダーで、エフェクト制作のほとんどの場面で使用できます。  
 作者がエフェクト制作を通じて培った経験と理解をもとに、業界で一般的な手法や慣例に沿って最適化・調整しています。
 

@@ -6,6 +6,11 @@
 
 **Docs** ([English](README.md), [日本語](README_JA.md), [中文](README_ZH.md))
 
+<p align="center">
+  <img width="100%" src="Documentation~/Images/showcase_ice.webp" alt="Ice spike effect"><br>
+  <font color="grey">Ice spike effect made with Shuriken. Everything except the ice meshes (spikes and shards) uses VFX Essential Shader.</font>
+</p>
+
 *VFX Essential Shader* is a general-purpose VFX shader for Unity Universal Render Pipeline (URP), suitable for the vast majority of VFX production needs.  
 It draws on the author's experience and understanding gained through VFX production, with optimizations and refinements based on established industry practices.
 

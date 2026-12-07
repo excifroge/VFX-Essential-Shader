@@ -6,6 +6,11 @@
 
 **文档** ([English](README.md), [日本語](README_JA.md), [中文](README_ZH.md))
 
+<p align="center">
+  <img width="100%" src="Documentation~/Images/showcase_ice.webp" alt="冰刺特效"><br>
+  <font color="grey">用 Shuriken 制作的冰刺特效。除冰的网格（冰刺和碎片）外，全部使用 VFX Essential Shader。</font>
+</p>
+
 *VFX Essential Shader* 是一款面向 Unity Universal Render Pipeline (URP) 的通用特效 Shader，适用于绝大多数 VFX 制作场合。  
 它源自作者在 VFX 制作中积累的经验与理解，并按照业界通行的规范做了优化和调整。
 
